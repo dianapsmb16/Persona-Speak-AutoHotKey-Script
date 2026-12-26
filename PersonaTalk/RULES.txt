@@ -1,0 +1,263 @@
+==============================================
+ PERSONA TALK - RULES
+ Prototype with five male-to-female personas
+==============================================
+
+GETTING STARTED
+---------------
+- Needs AutoHotkey 1.1.31 or later (not version 2).
+- Keep the folder together and run PersonaTalk.ahk.
+- Starts OFF, with the persona named in settings.ini.
+
+CONTROLS
+--------
+- Turn on:   a persona's switch word, "pspsps", "meow" x3, or Ctrl+Alt+P
+- Turn off:  "stop" or Ctrl+Alt+P
+- After turning it off yourself, only Ctrl+Alt+P turns it back on.
+- Turns off after 5 minutes without typing.
+- Switching persona restarts at stage 1.
+
+STAGES (a message = one press of Enter)
+---------------------------------------
+- Stage 1 (start):              persona words; "I" is unchanged
+- Stage 2 (after 6 messages):   third person as "he", more words, flirting
+- Stage 3 (after 12 messages):  "she", random actions, new period endings
+- Each stage change adds a transition line to that message.
+- Actions appear on about 1 in 2 stage 3 messages.
+
+TRANSFORMATION EXTRAS (each can be turned off in settings.ini)
+--------------------------------------------------------------
+- Gradual:  words change about 30% of the time at first, rising to 100%.
+- Slips:    at stage 2, sometimes "I~ er, this kitty".
+- Stutter:  an occasional "p-please" style stutter on flirty words.
+- Progress: a quarter of past messages counts as a head start, up to just
+            short of stage 3. "resetme" clears it for the current persona.
+- Fighting back: "I am a man" (or boy, guy, male, dude) is corrected and
+            moves the change along by 2 messages.
+            Stage 3 only by default (fightBackStage in settings.ini).
+
+MOOD, EVENTS AND RECOVERY
+-------------------------
+- Mood: words like "cute" or "pet" make the persona bolder (more actions).
+  Words like "busy" or "later" make it pouty ("...hmph.").
+- Events: from stage 2, an 8% chance per message of a themed spell lasting
+  3 more messages, with its own period endings.
+- Recovery: "wakeup" slides back toward stage 1 with each message, then turns
+  the script off and clears that persona's progress.
+- "stop" or Ctrl+Alt+P still end everything instantly.
+
+METER AND TRAY MENU
+-------------------
+- A small gauge in the bottom right shows persona, stage and mood while on.
+  It will appear in screen shares.
+- Ctrl+Alt+M opens the menu. The icon may be hidden under the ^ by the clock.
+- Right-click the tray icon to switch on/off, change persona, toggle features,
+  reset progress or quit. Menu changes last until restart.
+
+SWAP RULES (all personas)
+-------------------------
+- Reply words (yes, sure, thanks...) change only as a standalone reply.
+- Verbs (like, want, look...) change only when used as a verb.
+- Put "/" before a word to leave it as typed.
+- Messages starting with "/" are left alone.
+
+==============================================
+ CATGIRL
+==============================================
+Total swaps:     1000
+Switch word:     "catmode"
+Jump to stage 3: "catnip"
+Third person:    "this kitty"
+
+Stage 2 line:
+  *ears start twitching atop his head* w-wait, why is this kitty talking like that...?
+
+Stage 3 line:
+  *tail swishes as her voice turns soft and sweet* mmm... she doesn't remember ever being a boy~
+
+Stage 1 swaps (428 total, for example)
+  perceive -> purrceive
+  perceived -> purrceived
+  perceives -> purrceives
+  perception -> purrception
+
+Stage 2 swaps (475 total, for example)
+  really -> rly
+  very -> sooo
+  though -> tho
+  through -> thru
+
+Flirty swaps (63 total, for example)
+  hi -> hey there, cutie~
+  hello -> hey there, cutie~
+  hey -> heyyy~
+  yes -> yes please~
+
+Stage 3 actions (examples)
+  *tail swish*
+  *ears perk*
+  *purrs*
+  *licks paw*
+
+==============================================
+ SUCCUBUS
+==============================================
+Total swaps:     1000
+Switch word:     "hellmode"
+Jump to stage 3: "brimstone"
+Third person:    "this temptress"
+
+Stage 2 line:
+  *two little horns push through his hair* W-wait, why is this temptress purring every word...?
+
+Stage 3 line:
+  *her wings unfurl as her voice drips like honey* Mmm... a man? She can't recall ever being one~
+
+Stage 1 swaps (23 total, for example)
+  hi -> well, hello
+  hello -> well, well, hello
+  bad -> wicked
+  very -> sinfully
+
+Stage 2 swaps (952 total, for example)
+  good -> delicious
+  great -> divine
+  cute -> tempting
+  pretty -> ravishing
+
+Flirty swaps (18 total, for example)
+  yes -> mmm, yes~
+  sure -> for you? Anything~
+  thanks -> you're too sweet, darling~
+  hey -> hey there, mortal~
+
+Stage 3 actions (examples)
+  *tail curls around your wrist*
+  *wings stretch lazily*
+  *traces a nail along your jaw*
+  *winks slowly*
+
+==============================================
+ VAMPIRESS
+==============================================
+Total swaps:     1000
+Switch word:     "vampmode"
+Jump to stage 3: "moonrise"
+Third person:    "this lady"
+
+Stage 2 line:
+  *his canines lengthen and his words slow* How curious... why does this lady speak so?
+
+Stage 3 line:
+  *her silks rustle as she rises, pale and lovely* She has been a lady for centuries. What man?~
+
+Stage 1 swaps (28 total, for example)
+  hi -> good evening
+  hello -> good evening
+  hey -> ah, there you are
+  yes -> indeed
+
+Stage 2 swaps (948 total, for example)
+  tired -> weary
+  happy -> delighted
+  angry -> vexed
+  bored -> languid
+
+Flirty swaps (16 total, for example)
+  thanks -> how gallant of you~
+  cute -> enchanting
+  pretty -> exquisite
+  hot -> feverish
+
+Stage 3 actions (examples)
+  *fangs glint*
+  *swirls a glass of something red*
+  *offers a gloved hand*
+  *gazes through dark lashes*
+
+==============================================
+ ANDROID
+==============================================
+Total swaps:     1000
+Switch word:     "botmode"
+Jump to stage 3: "firmware"
+Third person:    "this unit"
+
+Stage 2 line:
+  *a soft chime sounds in his chest* Warning: voice module reconfiguring. W-why does this unit sound like that?
+
+Stage 3 line:
+  *her new voice hums, warm and smooth* Update complete. She cannot find any record of being a man~
+
+Stage 1 swaps (65 total, for example)
+  yes -> affirmative
+  yeah -> affirmative
+  yep -> affirmative
+  no -> negative
+
+Stage 2 swaps (896 total, for example)
+  the -> th-the
+  because -> b-because
+  what -> wh-what
+  why -> query: why
+
+Flirty swaps (29 total, for example)
+  yes -> affirmative, gladly~
+  sure -> anything within my parameters~
+  fine -> operating beautifully~
+  nice -> mmm, pleasant input~
+
+Stage 3 actions (examples)
+  *soft whirr*
+  *optics brighten*
+  *cooling fans spin up*
+  *tilts her head, studying you*
+
+==============================================
+ PRINCESS
+==============================================
+Total swaps:     1000
+Switch word:     "royalmode"
+Jump to stage 3: "coronation"
+Third person:    "this princess"
+
+Stage 2 line:
+  *a tiara settles on his head and will not budge* E-excuse me, why does this princess sound so fancy?
+
+Stage 3 line:
+  *her gown swishes as she pouts prettily* A prince? Silly. She has always been a princess... now pay attention to her~
+
+Stage 1 swaps (21 total, for example)
+  hi -> you may greet me
+  hello -> you may greet me
+  ok -> I shall allow it
+  okay -> I shall allow it
+
+Stage 2 swaps (959 total, for example)
+  like -> suppose I like
+  love -> secretly adore
+  miss -> noticed your absence, I mean
+  tired -> in need of pampering
+
+Flirty swaps (13 total, for example)
+  thanks -> hmph... thank you, I suppose~
+  sure -> only because you asked nicely~
+  nice -> rather sweet, actually~
+  hug -> royal cuddle
+
+Stage 3 actions (examples)
+  *flips her hair*
+  *adjusts her tiara*
+  *pouts*
+  *holds out her hand to be kissed*
+
+==============================================
+ FILES AND PRIVACY
+==============================================
+- settings.ini: shared settings (apps, timer, triggers, safeword).
+- personas\<name>\persona.ini: code words, stage lines, actions.
+- personas\<name>\words.ini: word swaps.
+- Restart after editing any file.
+- It watches typing in allowed apps, even while off. Nothing you type is saved or sent; state.ini
+  holds only a message count for each persona.
+- Browser password fields are NOT excluded. Turn it off before logging in.
